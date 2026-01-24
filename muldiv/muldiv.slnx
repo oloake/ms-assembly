@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="muldiv.vcxproj" Id="60660246-54ca-42c7-8bb4-e16aba6f5b2d" />
+</Solution>
